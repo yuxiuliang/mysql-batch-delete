@@ -37,7 +37,7 @@
 ### 2️⃣ 克隆项目
 
 ```bash
-git clone https://github.com/yuxiyuang/mysql-batch-delete.git
+git clone https://github.com/yuxiuliang/mysql-batch-delete.git
 cd mysql-batch-delete
 ```
 
