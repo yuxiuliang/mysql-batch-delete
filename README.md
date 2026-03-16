@@ -298,7 +298,7 @@ SOFTWARE.
 ## 👤 作者
 
 **余炘洋**  
-🔗 [GitHub](https://github.com/yuxiuyuang)  
+🔗 [GitHub](https://github.com/yuxiuliang)  
 
 > 💡 如果这个项目帮到了你，欢迎 ⭐️ Star 支持！
 
