@@ -272,7 +272,7 @@ git push origin your-branch
 ```
 MIT License
 
-Copyright (c) 2026 yuxiyuang
+Copyright (c) 2026 yuxinyuang
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -298,7 +298,7 @@ SOFTWARE.
 ## 👤 作者
 
 **余炘洋**  
-🔗 [GitHub](https://github.com/yuxiyuang)  
+🔗 [GitHub](https://github.com/yuxiuyuang)  
 
 > 💡 如果这个项目帮到了你，欢迎 ⭐️ Star 支持！
 
